@@ -10,3 +10,5 @@ __pycache__/
 
 # Generated logs
 logs/
+# Database and data backups
+backups/
