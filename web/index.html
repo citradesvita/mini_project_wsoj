@@ -2,7 +2,11 @@
 <html lang="id"><head><meta charset="UTF-8"><title>Dashboard BMKG & Apache2</title>
 <style>
 body{font-family:Arial,sans-serif;background:#0f172a;color:#e2e8f0;padding:24px}
-h1{color:#38bdf8;margin-bottom:4px}.sub{color:#94a3b8;margin-bottom:20px;font-size:14px}
+h1{color:#38bdf8;margin-bottom:4px}.sub{color:#94a3b8;margin-bottom:16px;font-size:14px}
+.status-bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#1e293b;padding:12px 16px;border-radius:8px;border:1px solid #334155;margin-bottom:20px;font-size:13px}
+.badge{background:#065f46;color:#a7f3d0;padding:4px 10px;border-radius:999px;font-weight:bold}
+.btn{background:#0284c7;color:#fff;text-decoration:none;padding:8px 14px;border-radius:6px;font-weight:bold;font-size:13px;display:inline-block}
+.btn:hover{background:#0369a1}
 .grid{display:flex;gap:16px;margin-bottom:20px;flex-wrap:wrap}
 .card{background:#1e293b;padding:16px;border-radius:8px;flex:1;min-width:260px;border:1px solid #334155}
 pre{background:#0f172a;padding:12px;border-radius:6px;color:#a7f3d0;font-size:13px;overflow-x:auto}
@@ -11,7 +15,14 @@ th,td{padding:10px;text-align:left;border-bottom:1px solid #334155;font-size:13p
 th{background:#0284c7;color:#fff}
 </style></head><body>
 <h1>Dashboard Monitoring Gempa BMKG & Traffic Apache2</h1>
-<div class="sub">Update Otomatis Pipeline Bash/Linux | Tanggal Data: 2026-12-11</div>
+<div class="sub">Update Otomatis Pipeline Bash/Linux | Tanggal Data: 2026-12-11 | Eksekusi Terakhir: 2026-12-11 22:17:35</div>
+<div class="status-bar">
+  <span>Status Pipeline: <span class="badge">HEALTHY</span></span>
+  <span>Apache2: <span class="badge">active</span></span>
+  <span>Cron: <span class="badge">active</span></span>
+  <a class="btn" href="gempa_bersih.csv" download>Unduh Data Gempa (CSV)</a>
+  <a class="btn" href="apache_access_bersih.csv" download>Unduh Log Apache (CSV)</a>
+</div>
 <div class="grid">
   <div class="card"><h3>Statistik Gempa Terkini</h3><pre>=== RINGKASAN STATISTIK GEMPA (2026-12-11) ===
 Total Kejadian Tercatat : 15
@@ -22,16 +33,16 @@ Magnitudo Terendah      : 5.1 SR (89 TimurLaut BANGKALAN-JATIM)
 Distribusi Potensi Tsunami:
 15 Tidak berpotensi tsunami</pre></div>
   <div class="card"><h3>Statistik Web Server</h3><pre>=== RINGKASAN TRAFFIC WEB SERVER (2026-12-11) ===
-Total Request HTTP : 10
+Total Request HTTP : 12
 
 Rekap HTTP Status Code:
-8 200
+10 200
 1 404
 1 301
 
 Top IP Pengakses:
-7 ::1
-3 10.0.2.2</pre></div>
+8 ::1
+4 10.0.2.2</pre></div>
 </div>
 <table><thead><tr><th>Tanggal</th><th>Jam</th><th>Koordinat</th><th>Magnitudo</th><th>Kedalaman</th><th>Wilayah</th><th>Potensi</th></tr></thead>
 <tbody><tr><td>02 Des 2026</td><td>20:17:44 WIB</td><td>0.76 LS, 99.71 BT</td><td><b>5.5 SR</b></td><td>55 km</td><td>49 BaratDaya PARIAMAN-SUMBAR</td><td>Tidak berpotensi tsunami</td></tr>
