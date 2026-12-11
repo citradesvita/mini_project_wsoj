@@ -1,62 +1,81 @@
 <!DOCTYPE html>
-<html lang="id"><head><meta charset="UTF-8"><title>Dashboard BMKG & Apache2</title>
-<style>
-body{font-family:Arial,sans-serif;background:#0f172a;color:#e2e8f0;padding:24px}
-h1{color:#38bdf8;margin-bottom:4px}.sub{color:#94a3b8;margin-bottom:16px;font-size:14px}
-.status-bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#1e293b;padding:12px 16px;border-radius:8px;border:1px solid #334155;margin-bottom:20px;font-size:13px}
-.badge{background:#065f46;color:#a7f3d0;padding:4px 10px;border-radius:999px;font-weight:bold}
-.btn{background:#0284c7;color:#fff;text-decoration:none;padding:8px 14px;border-radius:6px;font-weight:bold;font-size:13px;display:inline-block}
-.btn:hover{background:#0369a1}
-.grid{display:flex;gap:16px;margin-bottom:20px;flex-wrap:wrap}
-.card{background:#1e293b;padding:16px;border-radius:8px;flex:1;min-width:260px;border:1px solid #334155}
-pre{background:#0f172a;padding:12px;border-radius:6px;color:#a7f3d0;font-size:13px;overflow-x:auto}
-table{width:100%;border-collapse:collapse;background:#1e293b}
-th,td{padding:10px;text-align:left;border-bottom:1px solid #334155;font-size:13px}
-th{background:#0284c7;color:#fff}
-</style></head><body>
-<h1>Dashboard Monitoring Gempa BMKG & Traffic Apache2</h1>
-<div class="sub">Update Otomatis Pipeline Bash/Linux | Tanggal Data: 2026-12-11 | Eksekusi Terakhir: 2026-12-11 22:17:35</div>
-<div class="status-bar">
-  <span>Status Pipeline: <span class="badge">HEALTHY</span></span>
-  <span>Apache2: <span class="badge">active</span></span>
-  <span>Cron: <span class="badge">active</span></span>
-  <a class="btn" href="gempa_bersih.csv" download>Unduh Data Gempa (CSV)</a>
-  <a class="btn" href="apache_access_bersih.csv" download>Unduh Log Apache (CSV)</a>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SeismoOps — Monitoring BMKG & Apache2</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="topbar">
+  <div class="brand"><div class="logo">SO</div><div><div class="title">SeismoOps Telemetry</div><div class="sub">Automated BMKG & Apache2 Linux Pipeline</div></div></div>
+  <div class="actions">
+    <span class="pill-ok">Pipeline Healthy • Apache2: active • Cron: active</span>
+    <a class="btn btn-cyan" href="gempa_bersih.csv" download>Unduh CSV Gempa</a>
+    <a class="btn" href="apache_access_bersih.csv" download>Unduh CSV Apache</a>
+  </div>
 </div>
-<div class="grid">
-  <div class="card"><h3>Statistik Gempa Terkini</h3><pre>=== RINGKASAN STATISTIK GEMPA (2026-12-11) ===
-Total Kejadian Tercatat : 15
-Rata-rata Magnitudo     : 5.31 SR
-Magnitudo Tertinggi     : 5.6 SR (230 Tenggara SUMBAWABARAT-NTB)
-Magnitudo Terendah      : 5.1 SR (89 TimurLaut BANGKALAN-JATIM)
-
-Distribusi Potensi Tsunami:
-15 Tidak berpotensi tsunami</pre></div>
-  <div class="card"><h3>Statistik Web Server</h3><pre>=== RINGKASAN TRAFFIC WEB SERVER (2026-12-11) ===
-Total Request HTTP : 12
-
-Rekap HTTP Status Code:
-10 200
-1 404
-1 301
-
-Top IP Pengakses:
-8 ::1
-4 10.0.2.2</pre></div>
+<div class="container">
+  <div class="sec-head"><h1>Ringkasan Aktivitas Seismik & Web Server</h1><div class="sub">Dataset: 2026-12-12 • Update: 2026-12-12 00:08:11 WIB</div></div>
+  <div class="kpi-grid">
+    <div class="card"><div class="card-top"><span class="card-lbl">Total Kejadian</span><span class="card-tag">BMKG API</span></div><div class="card-val">15 <span style="font-size:14px;color:#94a3b8">Gempa</span></div><div class="card-foot">15 Tidak berpotensi tsunami</div></div>
+    <div class="card"><div class="card-top"><span class="card-lbl">Magnitudo Tertinggi</span><span class="card-tag" style="color:#fdba74">Peak</span></div><div class="card-val" style="color:#f97316">5.6 SR</div><div class="card-foot">230 Tenggara SUMBAWABARAT-NTB</div></div>
+    <div class="card"><div class="card-top"><span class="card-lbl">Rata-rata Magnitudo</span><span class="card-tag" style="color:#fcd34d">Mean</span></div><div class="card-val">5.29 SR</div><div class="card-foot">Terendah tercatat: 5.1 SR</div></div>
+    <div class="card"><div class="card-top"><span class="card-lbl">Traffic Web Server</span><span class="card-tag" style="color:#6ee7b7">Apache2</span></div><div class="card-val">51 <span style="font-size:14px;color:#94a3b8">Requests</span></div><div class="card-foot">Log: /var/log/apache2/access.log</div></div>
+  </div>
+  <div class="mid-grid">
+    <div class="panel">
+      <div class="panel-head"><div><div class="title">Distribusi Magnitudo Gempa</div><div class="sub">15 catatan gempa terkini</div></div>
+        <div class="legend"><span><i class="dot-sq" style="background:#14b8a6"></i>5.0–5.2</span><span><i class="dot-sq" style="background:#f59e0b"></i>5.3–5.4</span><span><i class="dot-sq" style="background:#f97316"></i>≥5.5 SR</span></div>
+      </div>
+      <div class="chart-box"><div class="bar-col"><span class="bar-txt">5.5</span><div class="bar bar-high" style="height:112px"></div><span class="bar-txt">02 Des</span></div>
+<div class="bar-col"><span class="bar-txt">5.2</span><div class="bar bar-low" style="height:64px"></div><span class="bar-txt">03 Des</span></div>
+<div class="bar-col"><span class="bar-txt">5.5</span><div class="bar bar-high" style="height:112px"></div><span class="bar-txt">03 Des</span></div>
+<div class="bar-col"><span class="bar-txt">5.1</span><div class="bar bar-low" style="height:47px"></div><span class="bar-txt">06 Des</span></div>
+<div class="bar-col"><span class="bar-txt">5.3</span><div class="bar bar-mid" style="height:80px"></div><span class="bar-txt">07 Des</span></div>
+<div class="bar-col"><span class="bar-txt">5.3</span><div class="bar bar-mid" style="height:80px"></div><span class="bar-txt">08 Des</span></div>
+<div class="bar-col"><span class="bar-txt">5.4</span><div class="bar bar-mid" style="height:96px"></div><span class="bar-txt">08 Des</span></div>
+<div class="bar-col"><span class="bar-txt">5.2</span><div class="bar bar-low" style="height:64px"></div><span class="bar-txt">09 Des</span></div>
+<div class="bar-col"><span class="bar-txt">5.3</span><div class="bar bar-mid" style="height:80px"></div><span class="bar-txt">09 Des</span></div>
+<div class="bar-col"><span class="bar-txt">5.3</span><div class="bar bar-mid" style="height:80px"></div><span class="bar-txt">10 Des</span></div>
+<div class="bar-col"><span class="bar-txt">5.3</span><div class="bar bar-mid" style="height:80px"></div><span class="bar-txt">11 Des</span></div>
+<div class="bar-col"><span class="bar-txt">5.6</span><div class="bar bar-high" style="height:127px"></div><span class="bar-txt">26 Nov</span></div>
+<div class="bar-col"><span class="bar-txt">5.1</span><div class="bar bar-low" style="height:47px"></div><span class="bar-txt">29 Nov</span></div>
+<div class="bar-col"><span class="bar-txt">5.2</span><div class="bar bar-low" style="height:64px"></div><span class="bar-txt">29 Nov</span></div>
+<div class="bar-col"><span class="bar-txt">5.1</span><div class="bar bar-low" style="height:47px"></div><span class="bar-txt">29 Nov</span></div></div>
+    </div>
+    <div class="panel"><div class="panel-head"><div><div class="title">Telemetri HTTP & Pengakses</div><div class="sub">Status code & IP klien Apache2</div></div></div><div class="prog-row"><div class="prog-lbl"><span>HTTP <b>200</b></span><span>40 req (78%)</span></div><div class="prog-bg"><div class="prog-fill" style="width:78%;background:#10b981"></div></div></div>
+<div class="prog-row"><div class="prog-lbl"><span>HTTP <b>404</b></span><span>6 req (11%)</span></div><div class="prog-bg"><div class="prog-fill" style="width:11%;background:#f59e0b"></div></div></div>
+<div class="prog-row"><div class="prog-lbl"><span>HTTP <b>403</b></span><span>4 req (7%)</span></div><div class="prog-bg"><div class="prog-fill" style="width:7%;background:#f59e0b"></div></div></div>
+<div class="prog-row"><div class="prog-lbl"><span>HTTP <b>301</b></span><span>1 req (1%)</span></div><div class="prog-bg"><div class="prog-fill" style="width:1%;background:#06b6d4"></div></div></div><div class="ip-box"><div class="sub" style="margin-bottom:6px">Top IP Pengakses</div><div class="ip-row"><code>10.0.2.2</code><span><b>41 hits</b></span></div>
+<div class="ip-row"><code>::1</code><span><b>10 hits</b></span></div></div></div>
+  </div>
+  <div class="panel">
+    <div class="panel-head"><div><div class="title">Log Data Gempa Terverifikasi</div><div class="sub">Pipeline Bash (jq, awk, sed, sort, uniq)</div></div>
+      <input type="text" id="myInput" onkeyup="myFunction()" placeholder="Cari wilayah gempa...">
+    </div>
+    <div class="table-wrap"><table id="myTable"><thead><tr><th>Tanggal</th><th>Waktu</th><th>Koordinat</th><th>Magnitudo</th><th>Kedalaman</th><th>Wilayah</th><th>Tsunami</th></tr></thead><tbody><tr><td>02 Des 2026</td><td class="muted">20:17:44 WIB</td><td><code>0.76 LS, 99.71 BT</code></td><td><span class="badge m-high">5.5 SR</span></td><td>55 km</td><td><b>49 BaratDaya PARIAMAN-SUMBAR</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>03 Des 2026</td><td class="muted">03:07:16 WIB</td><td><code>3.05 LU, 126.91 BT</code></td><td><span class="badge m-low">5.2 SR</span></td><td>80 km</td><td><b>108 Tenggara MELONGUANE-SULUT</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>03 Des 2026</td><td class="muted">18:32:10 WIB</td><td><code>8.37 LS, 121.40 BT</code></td><td><span class="badge m-high">5.5 SR</span></td><td>10 km</td><td><b>35 TimurLaut MBAY-NAGEKEO-NTT</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>06 Des 2026</td><td class="muted">13:03:18 WIB</td><td><code>6.25 LS, 113.07 BT</code></td><td><span class="badge m-low">5.1 SR</span></td><td>595 km</td><td><b>89 TimurLaut BANGKALAN-JATIM</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>07 Des 2026</td><td class="muted">00:33:58 WIB</td><td><code>10.36 LS, 122.57 BT</code></td><td><span class="badge m-mid">5.3 SR</span></td><td>28 km</td><td><b>74 BaratLaut ROTENDAO-NTT</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>08 Des 2026</td><td class="muted">08:03:46 WIB</td><td><code>8.26 LS, 116.69 BT</code></td><td><span class="badge m-mid">5.3 SR</span></td><td>10 km</td><td><b>31 BaratLaut PULAUPANJANG-NTB</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>08 Des 2026</td><td class="muted">12:56:01 WIB</td><td><code>7.62 LS, 128.15 BT</code></td><td><span class="badge m-mid">5.4 SR</span></td><td>150 km</td><td><b>71 TimurLaut MALUKUBRTDAYA</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>09 Des 2026</td><td class="muted">16:54:58 WIB</td><td><code>6.09 LS, 131.56 BT</code></td><td><span class="badge m-low">5.2 SR</span></td><td>111 km</td><td><b>138 BaratDaya MALUKUTENGGARA</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>09 Des 2026</td><td class="muted">18:07:17 WIB</td><td><code>3.80 LU, 123.06 BT</code></td><td><span class="badge m-mid">5.3 SR</span></td><td>534 km</td><td><b>270 BaratLaut TAHUNA-KEP.SANGIHE-SULUT</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>10 Des 2026</td><td class="muted">01:01:21 WIB</td><td><code>8.89 LS, 111.44 BT</code></td><td><span class="badge m-mid">5.3 SR</span></td><td>10 km</td><td><b>87 Tenggara PACITAN-JATIM</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>11 Des 2026</td><td class="muted">23:24:55 WIB</td><td><code>4.36 LU, 125.86 BT</code></td><td><span class="badge m-mid">5.3 SR</span></td><td>43 km</td><td><b>92 TimurLaut TAHUNA-KEP.SANGIHE-SULUT</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>26 Nov 2026</td><td class="muted">16:08:39 WIB</td><td><code>10.79 LS, 117.26 BT</code></td><td><span class="badge m-high">5.6 SR</span></td><td>10 km</td><td><b>230 Tenggara SUMBAWABARAT-NTB</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>29 Nov 2026</td><td class="muted">04:03:26 WIB</td><td><code>2.98 LU, 126.81 BT</code></td><td><span class="badge m-low">5.1 SR</span></td><td>10 km</td><td><b>114 Tenggara MELONGUANE-SULUT</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>29 Nov 2026</td><td class="muted">08:30:49 WIB</td><td><code>3.00 LU, 126.76 BT</code></td><td><span class="badge m-low">5.2 SR</span></td><td>10 km</td><td><b>111 Tenggara MELONGUANE-SULUT</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr>
+<tr><td>29 Nov 2026</td><td class="muted">22:18:57 WIB</td><td><code>0.10 LU, 124.09 BT</code></td><td><span class="badge m-low">5.1 SR</span></td><td>10 km</td><td><b>32 Tenggara BOLAANGUKI-BOLSEL-SULUT</b></td><td><span class="t-ok">Tidak berpotensi tsunami</span></td></tr></tbody></table></div>
+  </div>
 </div>
-<table><thead><tr><th>Tanggal</th><th>Jam</th><th>Koordinat</th><th>Magnitudo</th><th>Kedalaman</th><th>Wilayah</th><th>Potensi</th></tr></thead>
-<tbody><tr><td>02 Des 2026</td><td>20:17:44 WIB</td><td>0.76 LS, 99.71 BT</td><td><b>5.5 SR</b></td><td>55 km</td><td>49 BaratDaya PARIAMAN-SUMBAR</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>03 Des 2026</td><td>03:07:16 WIB</td><td>3.05 LU, 126.91 BT</td><td><b>5.2 SR</b></td><td>80 km</td><td>108 Tenggara MELONGUANE-SULUT</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>03 Des 2026</td><td>18:32:10 WIB</td><td>8.37 LS, 121.40 BT</td><td><b>5.5 SR</b></td><td>10 km</td><td>35 TimurLaut MBAY-NAGEKEO-NTT</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>06 Des 2026</td><td>13:03:18 WIB</td><td>6.25 LS, 113.07 BT</td><td><b>5.1 SR</b></td><td>595 km</td><td>89 TimurLaut BANGKALAN-JATIM</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>07 Des 2026</td><td>00:33:58 WIB</td><td>10.36 LS, 122.57 BT</td><td><b>5.3 SR</b></td><td>28 km</td><td>74 BaratLaut ROTENDAO-NTT</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>08 Des 2026</td><td>08:03:46 WIB</td><td>8.26 LS, 116.69 BT</td><td><b>5.3 SR</b></td><td>10 km</td><td>31 BaratLaut PULAUPANJANG-NTB</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>08 Des 2026</td><td>12:56:01 WIB</td><td>7.62 LS, 128.15 BT</td><td><b>5.4 SR</b></td><td>150 km</td><td>71 TimurLaut MALUKUBRTDAYA</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>09 Des 2026</td><td>16:54:58 WIB</td><td>6.09 LS, 131.56 BT</td><td><b>5.2 SR</b></td><td>111 km</td><td>138 BaratDaya MALUKUTENGGARA</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>09 Des 2026</td><td>18:07:17 WIB</td><td>3.80 LU, 123.06 BT</td><td><b>5.3 SR</b></td><td>534 km</td><td>270 BaratLaut TAHUNA-KEP.SANGIHE-SULUT</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>10 Des 2026</td><td>01:01:21 WIB</td><td>8.89 LS, 111.44 BT</td><td><b>5.3 SR</b></td><td>10 km</td><td>87 Tenggara PACITAN-JATIM</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>25 Nov 2026</td><td>19:08:11 WIB</td><td>0.43 LS, 123.08 BT</td><td><b>5.5 SR</b></td><td>56 km</td><td>56 TimurLaut PULAUPUAH-SULTENG</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>26 Nov 2026</td><td>16:08:39 WIB</td><td>10.79 LS, 117.26 BT</td><td><b>5.6 SR</b></td><td>10 km</td><td>230 Tenggara SUMBAWABARAT-NTB</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>29 Nov 2026</td><td>04:03:26 WIB</td><td>2.98 LU, 126.81 BT</td><td><b>5.1 SR</b></td><td>10 km</td><td>114 Tenggara MELONGUANE-SULUT</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>29 Nov 2026</td><td>08:30:49 WIB</td><td>3.00 LU, 126.76 BT</td><td><b>5.2 SR</b></td><td>10 km</td><td>111 Tenggara MELONGUANE-SULUT</td><td>Tidak berpotensi tsunami</td></tr>
-<tr><td>29 Nov 2026</td><td>22:18:57 WIB</td><td>0.10 LU, 124.09 BT</td><td><b>5.1 SR</b></td><td>10 km</td><td>32 Tenggara BOLAANGUKI-BOLSEL-SULUT</td><td>Tidak berpotensi tsunami</td></tr></tbody></table></body></html>
+<script>
+function myFunction() {
+  var input = document.getElementById("myInput");
+  var filter = input.value.toUpperCase();
+  var tr = document.getElementById("myTable").getElementsByTagName("tr");
+  for (var i = 0; i < tr.length; i++) {
+    var td = tr[i].getElementsByTagName("td")[5];
+    if (td) {
+      var txt = td.textContent || td.innerText;
+      tr[i].style.display = txt.toUpperCase().indexOf(filter) > -1 ? "" : "none";
+    }
+  }
+}
+</script></body></html>

@@ -1,0 +1,454 @@
+===== MEMULAI PIPELINE BMKG =====
+[1/4] Fetch data BMKG...
+Berhasil mengambil data gempa BMKG!
+[2/4] Transform data...
+Transformasi data berhasil!
+       tanggal  ...      dirasakan
+0  10 Des 2026  ...  III Tanggamus
+
+[1 rows x 10 columns]
+
+File CSV tersimpan di: /home/rayhan/mini_project_wsoj/data/earthquake.csv
+[3/4] Validate data...
+=== DATA QUALITY CHECK ===
+
+=== HASIL PEMERIKSAAN ===
+Nilai kosong: 0 [LOLOS]
+Data duplikat: 0 [LOLOS]
+Magnitudo tidak valid: 0 [LOLOS]
+Tanggal/waktu tidak valid: 0 [LOLOS]
+Lintang tidak valid: 0 [LOLOS]
+Bujur tidak valid: 0 [LOLOS]
+Kedalaman tidak valid: 0 [LOLOS]
+
+Ukuran dataset: (1, 10)
+
+Statistik magnitudo:
+count    1.0
+mean     3.5
+std      NaN
+min      3.5
+25%      3.5
+50%      3.5
+75%      3.5
+max      3.5
+Name: magnitudo, dtype: float64
+
+DATA LOLOS SELURUH PEMERIKSAAN!
+[4/4] Load ke PostgreSQL...
+Data gempa sudah ada, tidak dimasukkan ulang.
+===== PIPELINE BERHASIL =====
+===== MEMULAI PIPELINE BMKG =====
+[1/4] Fetch data BMKG...
+Berhasil mengambil data gempa BMKG!
+[2/4] Transform data...
+Transformasi data berhasil!
+       tanggal  ...      dirasakan
+0  10 Des 2026  ...  III Tanggamus
+
+[1 rows x 10 columns]
+
+File CSV tersimpan di: /home/rayhan/mini_project_wsoj/data/earthquake.csv
+[3/4] Validate data...
+=== DATA QUALITY CHECK ===
+
+=== HASIL PEMERIKSAAN ===
+Nilai kosong: 0 [LOLOS]
+Data duplikat: 0 [LOLOS]
+Magnitudo tidak valid: 0 [LOLOS]
+Tanggal/waktu tidak valid: 0 [LOLOS]
+Lintang tidak valid: 0 [LOLOS]
+Bujur tidak valid: 0 [LOLOS]
+Kedalaman tidak valid: 0 [LOLOS]
+
+Ukuran dataset: (1, 10)
+
+Statistik magnitudo:
+count    1.0
+mean     3.5
+std      NaN
+min      3.5
+25%      3.5
+50%      3.5
+75%      3.5
+max      3.5
+Name: magnitudo, dtype: float64
+
+DATA LOLOS SELURUH PEMERIKSAAN!
+[4/4] Load ke PostgreSQL...
+Data gempa sudah ada, tidak dimasukkan ulang.
+===== PIPELINE BERHASIL =====
+===== MEMULAI PIPELINE BMKG =====
+[1/4] Fetch data BMKG...
+Berhasil mengambil data gempa BMKG!
+[2/4] Transform data...
+Transformasi data berhasil!
+       tanggal  ...      dirasakan
+0  10 Des 2026  ...  III Tanggamus
+
+[1 rows x 10 columns]
+
+File CSV tersimpan di: /home/rayhan/mini_project_wsoj/data/earthquake.csv
+[3/4] Validate data...
+=== DATA QUALITY CHECK ===
+
+=== HASIL PEMERIKSAAN ===
+Nilai kosong: 0 [LOLOS]
+Data duplikat: 0 [LOLOS]
+Magnitudo tidak valid: 0 [LOLOS]
+Tanggal/waktu tidak valid: 0 [LOLOS]
+Lintang tidak valid: 0 [LOLOS]
+Bujur tidak valid: 0 [LOLOS]
+Kedalaman tidak valid: 0 [LOLOS]
+
+Ukuran dataset: (1, 10)
+
+Statistik magnitudo:
+count    1.0
+mean     3.5
+std      NaN
+min      3.5
+25%      3.5
+50%      3.5
+75%      3.5
+max      3.5
+Name: magnitudo, dtype: float64
+
+DATA LOLOS SELURUH PEMERIKSAAN!
+[4/4] Load ke PostgreSQL...
+Data gempa sudah ada, tidak dimasukkan ulang.
+===== PIPELINE BERHASIL =====
+===== MEMULAI PIPELINE BMKG =====
+[1/4] Fetch data BMKG...
+Berhasil mengambil data gempa BMKG!
+[2/4] Transform data...
+Transformasi data berhasil!
+       tanggal  ...      dirasakan
+0  10 Des 2026  ...  III Tanggamus
+
+[1 rows x 10 columns]
+
+File CSV tersimpan di: /home/rayhan/mini_project_wsoj/data/earthquake.csv
+[3/4] Validate data...
+=== DATA QUALITY CHECK ===
+
+=== HASIL PEMERIKSAAN ===
+Nilai kosong: 0 [LOLOS]
+Data duplikat: 0 [LOLOS]
+Magnitudo tidak valid: 0 [LOLOS]
+Tanggal/waktu tidak valid: 0 [LOLOS]
+Lintang tidak valid: 0 [LOLOS]
+Bujur tidak valid: 0 [LOLOS]
+Kedalaman tidak valid: 0 [LOLOS]
+
+Ukuran dataset: (1, 10)
+
+Statistik magnitudo:
+count    1.0
+mean     3.5
+std      NaN
+min      3.5
+25%      3.5
+50%      3.5
+75%      3.5
+max      3.5
+Name: magnitudo, dtype: float64
+
+DATA LOLOS SELURUH PEMERIKSAAN!
+[4/4] Load ke PostgreSQL...
+Data gempa sudah ada, tidak dimasukkan ulang.
+===== PIPELINE BERHASIL =====
+===== MEMULAI PIPELINE BMKG =====
+[1/4] Fetch data BMKG...
+Berhasil mengambil data gempa BMKG!
+[2/4] Transform data...
+Transformasi data berhasil!
+       tanggal  ...      dirasakan
+0  10 Des 2026  ...  III Tanggamus
+
+[1 rows x 10 columns]
+
+File CSV tersimpan di: /home/rayhan/mini_project_wsoj/data/earthquake.csv
+[3/4] Validate data...
+=== DATA QUALITY CHECK ===
+
+=== HASIL PEMERIKSAAN ===
+Nilai kosong: 0 [LOLOS]
+Data duplikat: 0 [LOLOS]
+Magnitudo tidak valid: 0 [LOLOS]
+Tanggal/waktu tidak valid: 0 [LOLOS]
+Lintang tidak valid: 0 [LOLOS]
+Bujur tidak valid: 0 [LOLOS]
+Kedalaman tidak valid: 0 [LOLOS]
+
+Ukuran dataset: (1, 10)
+
+Statistik magnitudo:
+count    1.0
+mean     3.5
+std      NaN
+min      3.5
+25%      3.5
+50%      3.5
+75%      3.5
+max      3.5
+Name: magnitudo, dtype: float64
+
+DATA LOLOS SELURUH PEMERIKSAAN!
+[4/4] Load ke PostgreSQL...
+Data gempa sudah ada, tidak dimasukkan ulang.
+===== PIPELINE BERHASIL =====
+===== MEMULAI PIPELINE BMKG =====
+[1/4] Fetch data BMKG...
+Berhasil mengambil data gempa BMKG!
+[2/4] Transform data...
+Transformasi data berhasil!
+       tanggal  ...      dirasakan
+0  10 Des 2026  ...  III Tanggamus
+
+[1 rows x 10 columns]
+
+File CSV tersimpan di: /home/rayhan/mini_project_wsoj/data/earthquake.csv
+[3/4] Validate data...
+=== DATA QUALITY CHECK ===
+
+=== HASIL PEMERIKSAAN ===
+Nilai kosong: 0 [LOLOS]
+Data duplikat: 0 [LOLOS]
+Magnitudo tidak valid: 0 [LOLOS]
+Tanggal/waktu tidak valid: 0 [LOLOS]
+Lintang tidak valid: 0 [LOLOS]
+Bujur tidak valid: 0 [LOLOS]
+Kedalaman tidak valid: 0 [LOLOS]
+
+Ukuran dataset: (1, 10)
+
+Statistik magnitudo:
+count    1.0
+mean     3.5
+std      NaN
+min      3.5
+25%      3.5
+50%      3.5
+75%      3.5
+max      3.5
+Name: magnitudo, dtype: float64
+
+DATA LOLOS SELURUH PEMERIKSAAN!
+[4/4] Load ke PostgreSQL...
+Data gempa sudah ada, tidak dimasukkan ulang.
+===== PIPELINE BERHASIL =====
+===== MEMULAI PIPELINE BMKG =====
+[1/4] Fetch data BMKG...
+Berhasil mengambil data gempa BMKG!
+[2/4] Transform data...
+/home/rayhan/mini_project_wsoj/scripts/run_pipeline.sh: line 14: /home/rayhan/mini_project_wsoj/.venv/bin/python: No such file or directory
+[2026-12-11 15:11:48] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 15:11:50] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 15:11:50] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 15:11:50] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 15:11:51] [CLEANING] Memulai transformasi data...
+[2026-12-11 15:11:51] [CLEANING] CSV bersih dan statistik tersimpan di /home/rayhan/mini_project_wsoj/data/clean/2026-12-11
+[2026-12-11 15:11:51] [ARCHIVE] Mengarsipkan raw/2026-12-10 -> /home/rayhan/mini_project_wsoj/data/archive/raw_2026-12-10.tar.gz
+===== MEMULAI PIPELINE BMKG =====
+[1/4] Fetch data BMKG...
+[2026-12-11 15:30:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 15:30:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 15:30:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 15:30:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 15:30:03] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 15:30:03] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 15:30:03] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 15:30:03] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2/4] Transform data...
+/home/rayhan/mini_project_wsoj/scripts/run_pipeline.sh: line 14: /home/rayhan/mini_project_wsoj/.venv/bin/python: No such file or directory
+===== MEMULAI PIPELINE BMKG =====
+[1/4] Fetch data BMKG...
+[2026-12-11 16:00:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 16:00:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 16:00:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 16:00:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 16:00:02] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 16:00:02] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 16:00:03] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 16:00:03] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2/4] Transform data...
+/home/rayhan/mini_project_wsoj/scripts/run_pipeline.sh: line 14: /home/rayhan/mini_project_wsoj/.venv/bin/python: No such file or directory
+===== MEMULAI PIPELINE BMKG =====
+[1/4] Fetch data BMKG...
+[2026-12-11 16:30:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 16:30:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 16:30:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 16:30:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 16:30:02] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 16:30:02] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 16:30:02] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 16:30:02] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2/4] Transform data...
+/home/rayhan/mini_project_wsoj/scripts/run_pipeline.sh: line 14: /home/rayhan/mini_project_wsoj/.venv/bin/python: No such file or directory
+===== MEMULAI PIPELINE BMKG =====
+[1/4] Fetch data BMKG...
+[2026-12-11 17:00:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 17:00:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 17:00:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 17:00:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 17:00:03] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 17:00:03] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 17:00:03] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 17:00:03] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2/4] Transform data...
+/home/rayhan/mini_project_wsoj/scripts/run_pipeline.sh: line 14: /home/rayhan/mini_project_wsoj/.venv/bin/python: No such file or directory
+[INFO] Pipeline dijalankan pada Fri Dec 11 05:30:01 PM WIB 2026
+[INFO] Pipeline dijalankan pada Fri Dec 11 06:00:01 PM WIB 2026
+[INFO] Pipeline dijalankan pada Fri Dec 11 06:30:02 PM WIB 2026
+[2026-12-11 18:43:10] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 18:43:11] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 18:43:12] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 18:43:12] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 18:43:12] [CLEANING] Memulai transformasi data...
+[2026-12-11 18:43:12] [CLEANING] CSV bersih dan statistik tersimpan di /home/rayhan/mini_project_wsoj/data/clean/2026-12-11
+[2026-12-11 18:43:12] [WEB] Dashboard HTML diperbarui di /var/www/html/gempa/index.html
+[2026-12-11 18:43:13] [MONITOR] Resource dicatat ke logs/resource.log
+/home/rayhan/mini_project_wsoj/scripts/backup_data.sh: line 5: rsync: command not found
+[2026-12-11 19:00:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 19:00:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 19:00:02] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 19:00:02] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 19:00:02] [CLEANING] Memulai transformasi data...
+[2026-12-11 19:00:02] [CLEANING] CSV bersih dan statistik tersimpan di /home/rayhan/mini_project_wsoj/data/clean/2026-12-11
+[2026-12-11 19:00:02] [WEB] Dashboard HTML diperbarui di /var/www/html/gempa/index.html
+[2026-12-11 19:00:03] [MONITOR] Resource dicatat ke logs/resource.log
+/home/rayhan/mini_project_wsoj/scripts/backup_data.sh: line 5: rsync: command not found
+/home/rayhan/mini_project_wsoj/scripts/backup_data.sh: line 5: rsync: command not found
+/home/rayhan/mini_project_wsoj/scripts/backup_data.sh: line 6: rsync: command not found
+sending incremental file list
+./
+autogempa.json
+earthquake.csv
+archive/
+archive/raw_2026-12-10.tar.gz
+clean/
+clean/2026-12-11/
+clean/2026-12-11/apache_access_bersih.csv
+clean/2026-12-11/gempa_bersih.csv
+clean/2026-12-11/statistik_gempa.txt
+clean/2026-12-11/statistik_web.txt
+raw/
+raw/2026-12-11/
+raw/2026-12-11/apache_access.log
+raw/2026-12-11/gempaterkini.json
+
+sent 9,714 bytes  received 225 bytes  19,878.00 bytes/sec
+total size is 8,773  speedup is 0.88
+sending incremental file list
+./
+fetch.log
+resource.log
+
+sent 3,069 bytes  received 57 bytes  6,252.00 bytes/sec
+total size is 2,858  speedup is 0.91
+[2026-12-11 19:12:32] [BACKUP] Sinkronisasi rsync selesai
+[2026-12-11 20:00:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 20:00:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 20:00:02] [ERROR] Gagal mengambil atau memvalidasi JSON BMKG.
+[2026-12-11 21:00:25] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 21:01:21] [ERROR] Jaringan ke data.bmkg.go.id terputus!
+[2026-12-11 22:00:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 22:00:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 22:00:04] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 22:00:04] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 22:00:04] [CLEANING] Memulai transformasi data...
+[2026-12-11 22:00:04] [CLEANING] CSV bersih dan statistik tersimpan di /home/rayhan/mini_project_wsoj/data/clean/2026-12-11
+[2026-12-11 22:00:04] [WEB] Dashboard HTML diperbarui di /var/www/html/gempa/index.html
+[2026-12-11 22:00:05] [MONITOR] Resource dicatat ke logs/resource.log
+sending incremental file list
+clean/2026-12-11/apache_access_bersih.csv
+clean/2026-12-11/gempa_bersih.csv
+clean/2026-12-11/statistik_gempa.txt
+clean/2026-12-11/statistik_web.txt
+raw/2026-12-11/apache_access.log
+raw/2026-12-11/gempaterkini.json
+
+sent 9,241 bytes  received 142 bytes  18,766.00 bytes/sec
+total size is 9,309  speedup is 0.99
+sending incremental file list
+resource.log
+
+sent 2,080 bytes  received 35 bytes  4,230.00 bytes/sec
+total size is 3,494  speedup is 1.65
+[2026-12-11 22:00:05] [BACKUP] Sinkronisasi rsync selesai
+[2026-12-11 22:17:35] [WEB] Dashboard HTML & tautan CSV diperbarui di /var/www/html/gempa/index.html
+[2026-12-11 23:00:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-11 23:00:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-11 23:00:04] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 23:00:04] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-11
+[2026-12-11 23:00:04] [CLEANING] Memulai transformasi data...
+[2026-12-11 23:00:04] [CLEANING] CSV bersih dan statistik tersimpan di /home/rayhan/mini_project_wsoj/data/clean/2026-12-11
+[2026-12-11 23:00:05] [WEB] Dashboard HTML & tautan CSV diperbarui di /var/www/html/gempa/index.html
+[2026-12-11 23:00:05] [MONITOR] Resource dicatat ke logs/resource.log
+sending incremental file list
+clean/2026-12-11/apache_access_bersih.csv
+clean/2026-12-11/gempa_bersih.csv
+clean/2026-12-11/statistik_gempa.txt
+clean/2026-12-11/statistik_web.txt
+raw/2026-12-11/apache_access.log
+raw/2026-12-11/gempaterkini.json
+
+sent 16,191 bytes  received 142 bytes  32,666.00 bytes/sec
+total size is 16,258  speedup is 1.00
+sending incremental file list
+resource.log
+
+sent 2,716 bytes  received 35 bytes  5,502.00 bytes/sec
+total size is 4,130  speedup is 1.50
+[2026-12-11 23:00:05] [BACKUP] Sinkronisasi rsync selesai
+[2026-12-11 23:22:11] [WEB] Dashboard SeismoOps diperbarui di /var/www/html/gempa/index.html
+[2026-12-11 23:38:43] [WEB] Dashboard diperbarui di /var/www/html/gempa/index.html
+[2026-12-11 23:48:52] [WEB] Dashboard diperbarui di /var/www/html/gempa/index.html
+[2026-12-11 23:55:05] [WEB] Dashboard diperbarui di /var/www/html/gempa/index.html
+[2026-12-12 00:00:01] [INGESTION] Mengecek konektivitas jaringan ke data.bmkg.go.id...
+[2026-12-12 00:00:02] [INGESTION] Koneksi jaringan OK.
+[2026-12-12 00:00:03] [INGESTION] Berhasil menarik gempaterkini.json ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-12
+[2026-12-12 00:00:03] [INGESTION] Berhasil menyalin access.log Apache ke /home/rayhan/mini_project_wsoj/data/raw/2026-12-12
+[2026-12-12 00:00:03] [CLEANING] Memulai transformasi data...
+[2026-12-12 00:00:03] [CLEANING] CSV bersih dan statistik tersimpan di /home/rayhan/mini_project_wsoj/data/clean/2026-12-12
+[2026-12-12 00:00:03] [ARCHIVE] Mengarsipkan raw/2026-12-11 -> /home/rayhan/mini_project_wsoj/data/archive/raw_2026-12-11.tar.gz
+[2026-12-12 00:00:03] [ARCHIVE] Mengarsipkan clean/2026-12-11 -> /home/rayhan/mini_project_wsoj/data/archive/clean_2026-12-11.tar.gz
+[2026-12-12 00:00:04] [MONITOR] Resource dicatat ke logs/resource.log
+sending incremental file list
+deleting clean/2026-12-11/statistik_web.txt
+deleting clean/2026-12-11/statistik_gempa.txt
+deleting clean/2026-12-11/gempa_bersih.csv
+deleting clean/2026-12-11/apache_access_bersih.csv
+deleting clean/2026-12-11/
+deleting raw/2026-12-11/gempaterkini.json
+deleting raw/2026-12-11/apache_access.log
+deleting raw/2026-12-11/
+archive/
+archive/clean_2026-12-11.tar.gz
+archive/raw_2026-12-11.tar.gz
+clean/
+clean/2026-12-12/
+clean/2026-12-12/apache_access_bersih.csv
+clean/2026-12-12/gempa_bersih.csv
+clean/2026-12-12/statistik_gempa.txt
+clean/2026-12-12/statistik_web.txt
+raw/
+raw/2026-12-12/
+raw/2026-12-12/apache_access.log
+raw/2026-12-12/gempaterkini.json
+
+sent 22,726 bytes  received 467 bytes  46,386.00 bytes/sec
+total size is 22,627  speedup is 0.98
+sending incremental file list
+resource.log
+
+sent 3,352 bytes  received 35 bytes  6,774.00 bytes/sec
+total size is 4,766  speedup is 1.41
+[2026-12-12 00:00:04] [BACKUP] Sinkronisasi rsync selesai
+[2026-12-12 00:01:07] [WEB] Dashboard SeismoOps diperbarui di /var/www/html/gempa/index.html
+[2026-12-12 00:04:29] [WEB] Dashboard SeismoOps diperbarui di /var/www/html/gempa/index.html
+[2026-12-12 00:04:29] [WEB] Dashboard SeismoOps diperbarui di /var/www/html/gempa/index.html
+[2026-12-12 00:04:29] [WEB] Dashboard SeismoOps diperbarui di /var/www/html/gempa/index.html
+[2026-12-12 00:04:29] [WEB] Dashboard SeismoOps diperbarui di /var/www/html/gempa/index.html
+[2026-12-12 00:08:11] [WEB] Dashboard SeismoOps diperbarui di /var/www/html/gempa/index.html

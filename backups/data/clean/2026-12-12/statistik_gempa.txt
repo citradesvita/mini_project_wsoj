@@ -1,0 +1,8 @@
+=== RINGKASAN STATISTIK GEMPA (2026-12-12) ===
+Total Kejadian Tercatat : 15
+Rata-rata Magnitudo     : 5.29 SR
+Magnitudo Tertinggi     : 5.6 SR (230 Tenggara SUMBAWABARAT-NTB)
+Magnitudo Terendah      : 5.1 SR (89 TimurLaut BANGKALAN-JATIM)
+
+Distribusi Potensi Tsunami:
+15 Tidak berpotensi tsunami
