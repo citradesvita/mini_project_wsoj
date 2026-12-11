@@ -1,4 +1,10 @@
-data/
-logs/
-backups/
-*.tar.gz
+> data/
+> *.csv
+> *.json
+> *.tar.gz
+> logs/
+> backups/
+> .log
+.venv/
+__pychace__/
+*.py[cod]
