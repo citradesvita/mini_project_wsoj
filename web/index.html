@@ -1,12 +1,51 @@
 <!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <title>Portal Data Otomatis - WSOJ</title>
-</head>
-<body>
-  <h1>Portal Data Otomatis</h1>
-  <p>Status: Kerangka DevOps aktif, menunggu integrasi pipeline &amp; web server.</p>
-</body>
-</html>
-<!-- uji hook Fri Dec 11 05:12:00 PM WIB 2026 -->
+<html lang="id"><head><meta charset="UTF-8"><title>Dashboard BMKG & Apache2</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0f172a;color:#e2e8f0;padding:24px}
+h1{color:#38bdf8;margin-bottom:4px}.sub{color:#94a3b8;margin-bottom:20px;font-size:14px}
+.grid{display:flex;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.card{background:#1e293b;padding:16px;border-radius:8px;flex:1;min-width:260px;border:1px solid #334155}
+pre{background:#0f172a;padding:12px;border-radius:6px;color:#a7f3d0;font-size:13px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#1e293b}
+th,td{padding:10px;text-align:left;border-bottom:1px solid #334155;font-size:13px}
+th{background:#0284c7;color:#fff}
+</style></head><body>
+<h1>Dashboard Monitoring Gempa BMKG & Traffic Apache2</h1>
+<div class="sub">Update Otomatis Pipeline Bash/Linux | Tanggal Data: 2026-12-11</div>
+<div class="grid">
+  <div class="card"><h3>Statistik Gempa Terkini</h3><pre>=== RINGKASAN STATISTIK GEMPA (2026-12-11) ===
+Total Kejadian Tercatat : 15
+Rata-rata Magnitudo     : 5.31 SR
+Magnitudo Tertinggi     : 5.6 SR (230 Tenggara SUMBAWABARAT-NTB)
+Magnitudo Terendah      : 5.1 SR (89 TimurLaut BANGKALAN-JATIM)
+
+Distribusi Potensi Tsunami:
+15 Tidak berpotensi tsunami</pre></div>
+  <div class="card"><h3>Statistik Web Server</h3><pre>=== RINGKASAN TRAFFIC WEB SERVER (2026-12-11) ===
+Total Request HTTP : 10
+
+Rekap HTTP Status Code:
+8 200
+1 404
+1 301
+
+Top IP Pengakses:
+7 ::1
+3 10.0.2.2</pre></div>
+</div>
+<table><thead><tr><th>Tanggal</th><th>Jam</th><th>Koordinat</th><th>Magnitudo</th><th>Kedalaman</th><th>Wilayah</th><th>Potensi</th></tr></thead>
+<tbody><tr><td>02 Des 2026</td><td>20:17:44 WIB</td><td>0.76 LS, 99.71 BT</td><td><b>5.5 SR</b></td><td>55 km</td><td>49 BaratDaya PARIAMAN-SUMBAR</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>03 Des 2026</td><td>03:07:16 WIB</td><td>3.05 LU, 126.91 BT</td><td><b>5.2 SR</b></td><td>80 km</td><td>108 Tenggara MELONGUANE-SULUT</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>03 Des 2026</td><td>18:32:10 WIB</td><td>8.37 LS, 121.40 BT</td><td><b>5.5 SR</b></td><td>10 km</td><td>35 TimurLaut MBAY-NAGEKEO-NTT</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>06 Des 2026</td><td>13:03:18 WIB</td><td>6.25 LS, 113.07 BT</td><td><b>5.1 SR</b></td><td>595 km</td><td>89 TimurLaut BANGKALAN-JATIM</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>07 Des 2026</td><td>00:33:58 WIB</td><td>10.36 LS, 122.57 BT</td><td><b>5.3 SR</b></td><td>28 km</td><td>74 BaratLaut ROTENDAO-NTT</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>08 Des 2026</td><td>08:03:46 WIB</td><td>8.26 LS, 116.69 BT</td><td><b>5.3 SR</b></td><td>10 km</td><td>31 BaratLaut PULAUPANJANG-NTB</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>08 Des 2026</td><td>12:56:01 WIB</td><td>7.62 LS, 128.15 BT</td><td><b>5.4 SR</b></td><td>150 km</td><td>71 TimurLaut MALUKUBRTDAYA</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>09 Des 2026</td><td>16:54:58 WIB</td><td>6.09 LS, 131.56 BT</td><td><b>5.2 SR</b></td><td>111 km</td><td>138 BaratDaya MALUKUTENGGARA</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>09 Des 2026</td><td>18:07:17 WIB</td><td>3.80 LU, 123.06 BT</td><td><b>5.3 SR</b></td><td>534 km</td><td>270 BaratLaut TAHUNA-KEP.SANGIHE-SULUT</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>10 Des 2026</td><td>01:01:21 WIB</td><td>8.89 LS, 111.44 BT</td><td><b>5.3 SR</b></td><td>10 km</td><td>87 Tenggara PACITAN-JATIM</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>25 Nov 2026</td><td>19:08:11 WIB</td><td>0.43 LS, 123.08 BT</td><td><b>5.5 SR</b></td><td>56 km</td><td>56 TimurLaut PULAUPUAH-SULTENG</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>26 Nov 2026</td><td>16:08:39 WIB</td><td>10.79 LS, 117.26 BT</td><td><b>5.6 SR</b></td><td>10 km</td><td>230 Tenggara SUMBAWABARAT-NTB</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>29 Nov 2026</td><td>04:03:26 WIB</td><td>2.98 LU, 126.81 BT</td><td><b>5.1 SR</b></td><td>10 km</td><td>114 Tenggara MELONGUANE-SULUT</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>29 Nov 2026</td><td>08:30:49 WIB</td><td>3.00 LU, 126.76 BT</td><td><b>5.2 SR</b></td><td>10 km</td><td>111 Tenggara MELONGUANE-SULUT</td><td>Tidak berpotensi tsunami</td></tr>
+<tr><td>29 Nov 2026</td><td>22:18:57 WIB</td><td>0.10 LU, 124.09 BT</td><td><b>5.1 SR</b></td><td>10 km</td><td>32 Tenggara BOLAANGUKI-BOLSEL-SULUT</td><td>Tidak berpotensi tsunami</td></tr></tbody></table></body></html>
