@@ -1,14 +1,4 @@
-# Python virtual environment
-.venv/
-
-# Python cache
-__pycache__/
-*.py[cod]
-
-# Environment variables
-.env
-
-# Generated logs
+data/
 logs/
-# Database and data backups
 backups/
+*.tar.gz
