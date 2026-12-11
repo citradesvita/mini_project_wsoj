@@ -52,5 +52,6 @@ th{background:#0284c7;color:#fff}
 <tbody>$ROWS</tbody></table></body></html>
 HTML
 
+chmod 644 "$WEB_DIR"/*.csv "$WEB_OUT"
 cp -r "$WEB_DIR"/* "$BASE_DIR/web/"
 echo "[$NOW] [WEB] Dashboard HTML & tautan CSV diperbarui di $WEB_OUT" | tee -a "$LOG_FILE"
